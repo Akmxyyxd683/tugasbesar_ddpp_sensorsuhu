@@ -3,5 +3,7 @@
 
 int main()
 {
-    output();
+    outputMenu();
+
+    return 0;
 }
