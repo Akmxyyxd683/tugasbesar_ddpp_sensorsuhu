@@ -1,18 +1,38 @@
+// input_body.c
 #include <stdio.h>
+#include <string.h>
 #include "input_h.h"
 
-void inputData(panel *data){
+void inputData(panel *data)
+{
     printf("====================\n");
     printf("Masukkan data sensor \n");
     printf("====================\n");
+
     printf("Kode sensor: ");
-    scanf("%s", &data->id_sensor); 
-    printf("Nama Panel: ");
-    scanf("%s", &data->nama_panel);
-    printf("Panel Utility jenis sensor: ");
-    scanf("%d", &data->jenis_sensor);
+    scanf("%9s", data->id_sensor);
+    getchar();
+
+    printf("Nama panel: ");
+    fgets(data->nama_panel, sizeof(data->nama_panel), stdin);
+    data->nama_panel[strcspn(data->nama_panel, "\n")] = '\0';
+
+    do
+    {
+        printf("Jenis sensor: ");
+        scanf("%d", &data->jenis_sensor);
+
+        if (data->jenis_sensor < 1 || data->jenis_sensor > 3)
+        {
+            printf("\nData tidak valid!! Silahkan masukkan ulang\n");
+            printf("---------------------\n");
+        }
+
+    } while (data->jenis_sensor < 1 || data->jenis_sensor > 3);
+
     printf("Nilai sensor: ");
-    scanf("%.2f", &data->nilai_sensor);
+    scanf("%f", &data->nilai_sensor);
+
     printf("Batas temperatur: ");
-    scanf("%.2f", &data->batas_temperatur);
+    scanf("%f", &data->batas_temperatur);
 };
