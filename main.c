@@ -3,6 +3,5 @@
 
 int main(){
     tampilkanMenu();
-
     return 0;
 }
