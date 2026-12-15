@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "data.h"
+#include "output_h.h"
 
 void outputMenu()
 {
@@ -8,4 +8,9 @@ void outputMenu()
     printf("===================================================================================================================================\n");
     printf("Kode    Nama Panel              Jenis Sensor          Nilai Sensor          BatasTemp(C)          Temp(C)          Status          \n");
     printf("-----------------------------------------------------------------------------------------------------------------------------------\n");
+}
+
+void outputData()
+{
+    
 }
