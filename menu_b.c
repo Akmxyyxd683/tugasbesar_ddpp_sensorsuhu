@@ -1,13 +1,15 @@
 #include <stdio.h>
 #include "menu_h.c"
+#include "input_h.h"
 
 void tampilkanMenu(){
     int pilihan;
+    panel sensor;
 
     do{
-        printf("\n====================================\n");
+        printf("\n==============================================\n");
         printf("SISTEM MONIORING SENSOR TEMPERATUR PANEL LISTRIK");
-        printf("\n====================================\n");
+        printf("\n==============================================\n");
 
         printf("MENU UTAMA\n");
         printf("1.Input Data\n");
@@ -16,10 +18,10 @@ void tampilkanMenu(){
         
         printf("Pilihan: ");
         scanf("%d", &pilihan);
+        printf("\n");
         switch(pilihan){
         case 1:
-        printf("atar goblok");
-        exit(0);
+        inputData(&sensor);
         break;
         case 2:
         printf("atar tolol");
