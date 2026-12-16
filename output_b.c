@@ -21,7 +21,20 @@ void outputData(panel data)
 {
     printf("%-6s", data.id_sensor);
     printf("%-28s", data.nama_panel);
-    printf("%-15d", data.jenis_sensor);
+
+    if (data.jenis_sensor == 1)
+    {
+        printf("%-15s", "Celsius");
+    }
+    else if (data.jenis_sensor == 2)
+    {
+        printf("%-15s", "Fahrenheit");
+    }
+    else
+    {
+        printf("%-15s", "Kelvin");
+    }
+
     printf("%-15.2f", data.nilai_sensor);
     printf("%-17.2f", data.batas_temperatur);
     printf("\n");

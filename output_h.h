@@ -1,4 +1,4 @@
-//output_h.h
+// output_h.h
 #ifndef OUTPUT_H
 #define OUTPUT_H
 #include "input_h.h"
