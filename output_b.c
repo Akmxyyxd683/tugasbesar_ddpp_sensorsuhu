@@ -24,8 +24,6 @@ void outputData(panel data)
     printf("%-15d", data.jenis_sensor);
     printf("%-15.2f", data.nilai_sensor);
     printf("%-17.2f", data.batas_temperatur);
-    printf("%-14d", data.temp);
-    printf("%-15s", data.status);
     printf("\n");
 }
 
