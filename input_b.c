@@ -35,4 +35,10 @@ void inputData(panel *data)
 
     printf("Batas temperatur: ");
     scanf("%f", &data->batas_temperatur);
+
+    printf("temperatur: ");
+    scanf("%d", &data->temp);
+
+    printf("Status: ");
+    scanf("%9s", &data->status);
 };

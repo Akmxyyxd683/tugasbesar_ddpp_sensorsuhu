@@ -8,6 +8,8 @@ typedef struct {
     int jenis_sensor;
     float nilai_sensor;
     float batas_temperatur;
+    int temp;
+    char status[10];
 } panel;
 
 void inputData(panel *data);

@@ -4,30 +4,32 @@
 
 void outputMenu()
 {
-    printf("\n\n===================================================================================================================================\n");
-    printf("                                            MONITORING SENSOR TEMPERATUR PANEL LISTRIK                                             \n");
-    printf("===================================================================================================================================\n");
-    printf("%-8s", "Kode");
-    printf("%-24s", "Nama Panel");
-    printf("%-22s", "Jenis Sensor");
-    printf("%-22s", "Nilai Sensor");
-    printf("%-22s", "BatasTemp(C)");
-    printf("%-17s", "Temp(C)");
-    printf("%-16s\n", "Status");
-    printf("-----------------------------------------------------------------------------------------------------------------------------------\n");
+    printf("\n\n=============================================================================================================\n");
+    printf("                                 MONITORING SENSOR TEMPERATUR PANEL LISTRIK                                  \n");
+    printf("=============================================================================================================\n");
+    printf("%-6s", "Kode");
+    printf("%-28s", "Nama Panel");
+    printf("%-15s", "Jenis Sensor");
+    printf("%-15s", "Nilai Sensor");
+    printf("%-16s", "Batas Temp(C)");
+    printf("%-15s", "Temp(C)");
+    printf("%-15s\n", "Status");
+    printf("-------------------------------------------------------------------------------------------------------------\n");
 }
 
 void outputData(panel data)
 {
-    printf("%-8s", data.id_sensor);
-    printf("%-24s", data.nama_panel);
-    printf("%-22d", data.jenis_sensor);
-    printf("%-22.2f", data.nilai_sensor);
-    printf("%-22.2f", data.batas_temperatur);
+    printf("%-6s", data.id_sensor);
+    printf("%-28s", data.nama_panel);
+    printf("%-15d", data.jenis_sensor);
+    printf("%-15.2f", data.nilai_sensor);
+    printf("%-17.2f", data.batas_temperatur);
+    printf("%-14d", data.temp);
+    printf("%-15s", data.status);
     printf("\n");
 }
 
 void outputMenuFoot()
 {
-    printf("-----------------------------------------------------------------------------------------------------------------------------------\n");
+    printf("-------------------------------------------------------------------------------------------------------------\n");
 }
