@@ -17,27 +17,30 @@ void outputMenu()
     printf("-------------------------------------------------------------------------------------------------------------\n");
 }
 
-void outputData(panel data)
+void outputData(panel data[0], int jumlahSensor)
 {
-    printf("%-6s", data.id_sensor);
-    printf("%-28s", data.nama_panel);
+     for (int i = 0; i < jumlahSensor; i++)
+    {
+        printf("%-6s", data[i].id_sensor);
+        printf("%-28s", data[i].nama_panel);
 
-    if (data.jenis_sensor == 1)
-    {
-        printf("%-15s", "Celsius");
-    }
-    else if (data.jenis_sensor == 2)
-    {
-        printf("%-15s", "Fahrenheit");
-    }
-    else
-    {
-        printf("%-15s", "Kelvin");
-    }
+        if (data[i].jenis_sensor == 1)
+        {
+            printf("%-15s", "Celsius");
+        }
+        else if (data[i].jenis_sensor == 2)
+        {
+            printf("%-15s", "Fahrenheit");
+        }
+        else
+        {
+            printf("%-15s", "Kelvin");
+        }
 
-    printf("%-15.2f", data.nilai_sensor);
-    printf("%-17.2f", data.batas_temperatur);
-    printf("\n");
+        printf("%-15.2f", data[i].nilai_sensor);
+        printf("%-16.2f", data[i].batas_temperatur);
+        printf("\n");
+    }
 }
 
 void outputMenuFoot()

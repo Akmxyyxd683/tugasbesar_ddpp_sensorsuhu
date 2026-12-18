@@ -5,7 +5,7 @@
 
 void outputMenu();
 
-void outputData(panel data);
+void outputData(panel data[0], int jumlahSensor);
 
 void outputMenuFoot();
 

@@ -5,14 +5,13 @@
 
 int main()
 {
-    outputMenu();
-
-    panel data;
+    panel data[20];
+    int jumlahSensor;
 
     FILE *file = fopen("sensor.dat", "rb");
     fread(&data, sizeof(panel), 1, file);
 
-    outputData(data);
+    outputData(data, jumlahSensor);
     outputMenuFoot();
 
     fclose(file);
